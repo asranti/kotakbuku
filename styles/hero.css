@@ -1,0 +1,74 @@
+/* =========================================================
+   KOTAK BUKU - Clean Full Width Hero (Full Original Aspect Image)
+   ========================================================= */
+
+.hero-section {
+  width: 100%;
+  padding: 1.5rem 0 2.5rem;
+  background-color: #FFFFFF;
+}
+
+.hero-fullwidth-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* 1. Full Width Banner Image - Uncropped Original Aspect Ratio */
+.hero-banner-wrapper {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(40, 116, 197, 0.08);
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+}
+
+.hero-fullwidth-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* 2. Text Section Below the Image (Full Width & Hoodie Blue Theme) */
+.hero-text-bottom {
+  text-align: center;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hero-title-clean {
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #1A5493; /* Deep Hoodie Cerulean Blue */
+  letter-spacing: -0.025em;
+  margin-bottom: 0.85rem;
+}
+
+.hero-title-clean .highlight {
+  color: #2874C5; /* Exact Sweater Blue Highlight */
+}
+
+.hero-desc-clean {
+  font-size: 1.15rem;
+  color: #334155; /* Slate Blue-Gray */
+  line-height: 1.75;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title-clean {
+    font-size: 2rem;
+  }
+  .hero-desc-clean {
+    font-size: 1rem;
+  }
+}
